@@ -4,15 +4,15 @@
     <title>NotchSpace Updates</title>
 
     <item>
-      <title>Version 2.0.3</title>
-      <pubDate>Tue, 30 Nov 2026 12:47:04 +0000</pubDate>
+      <title>Version 2.0.4</title>
+      <pubDate>Tue, 29 Dec 2026 04:20:39 +0000</pubDate>
 
       <enclosure
-        url="https://github.com/fimaljo/notchspace-releases/releases/download/v2.0.3/NotchSpace.dmg"
-        sparkle:version="27"
-        sparkle:shortVersionString="2.0.3"
-        sparkle:edSignature="/ReSMYM6BSx9L5jx7FvfSNcdqxtOLLBKqCTOM2raWPDt4KrTfvM/lIfsxBIFPTAfAxVIc/v/WlGmlsVNCJ3GCw=="
-        length="26993740"
+        url="https://github.com/fimaljo/notchspace-releases/releases/download/v2.0.4/NotchSpace.dmg"
+        sparkle:version="28"
+        sparkle:shortVersionString="2.0.4"
+        sparkle:edSignature="ueLqUFmaD/Ui0hgWkrw0fGvUV7I/LVfGgQvOUQSzy4t41Ok541SN28OJYhWNCbQwfqcEZvs0hzkjM1qd/wX/Aw=="
+        length="27220753"
         type="application/octet-stream"/>
     </item>
 
